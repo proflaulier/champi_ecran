@@ -5,7 +5,8 @@
         "core": "*",
         "radio": "*",
         "microphone": "*",
-        "Grove": "github:seeed-studio/pxt-grove#v0.7.5"
+        "Grove": "github:seeed-studio/pxt-grove#v0.7.5",
+        "datalogger": "*"
     },
     "files": [
         "main.blocks",
