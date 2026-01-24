@@ -19,6 +19,7 @@ let luminosite = 0
 let tauxCO2 = 0
 let temperature = 0
 let humidite = 0
+datalogger.deleteLog()
 radio.setGroup(48)
 humidite = 0
 temperature = 0
