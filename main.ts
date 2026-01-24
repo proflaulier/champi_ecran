@@ -1,6 +1,9 @@
 datalogger.onLogFull(function () {
     datalogger.deleteLog()
 })
+input.onButtonPressed(Button.A, function () {
+    datalogger.deleteLog()
+})
 radio.onReceivedValue(function (name, value) {
     if (name == "humidite") {
         humidite = value
@@ -19,7 +22,6 @@ let luminosite = 0
 let tauxCO2 = 0
 let temperature = 0
 let humidite = 0
-datalogger.deleteLog()
 radio.setGroup(48)
 humidite = 0
 temperature = 0
@@ -33,8 +35,8 @@ grove.lcd_show_string("champignon", 0, 1)
 basic.pause(2000)
 grove.lcd_clear()
 basic.forever(function () {
-    grove.lcd_show_string("H°=" + humidite, 0, 0)
-    grove.lcd_show_string("T°=" + temperature, 8, 0)
+    grove.lcd_show_string("Hum=" + humidite, 0, 0)
+    grove.lcd_show_string("Tem=" + temperature, 8, 0)
     grove.lcd_show_string("CO2=" + tauxCO2, 0, 1)
     grove.lcd_show_string("Lux=" + luminosite, 8, 1)
     datalogger.log(
