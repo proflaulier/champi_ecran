@@ -45,5 +45,6 @@ basic.forever(function () {
     datalogger.createCV("CO2", tauxCO2),
     datalogger.createCV("Luminosite", luminosite)
     )
+    serial.writeLine("H=" + humidite + "/" + "T=" + temperature + "/" + "C=" + tauxCO2 + "-" + "L=" + luminosite)
     basic.pause(5000)
 })
